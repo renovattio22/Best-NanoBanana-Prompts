@@ -1,20 +1,6 @@
-# 🍌 nanoBanana Prompts
+# 🍌 Best Google nanoBanana Prompts
 
-A curated collection of high-impact prompts for **nanoBanana**, organized by use case and difficulty level.
-Use this repo to quickly find reliable prompts for experimenting, benchmarking, or building on top of nanoBanana.
-
----
-
-## ✨ What is this repo?
-
-This repository collects:
-
-- **Battle-tested prompts** that consistently produce strong results.
-- **Themed prompt sets** for coding, writing, analysis, productivity, and more.
-- **Prompt patterns** (templates) you can adapt to your own projects.
-- **Usage examples** so you can see expected inputs and outputs before you run them.
-
-> ⚠️ Note: This repo is *not* affiliated with the creators of nanoBanana (unless you are 😉). It’s just a community-style collection.
+A carefully curated catalog of high-impact **Google nanoBanana** prompts focused on photorealistic portrait editing, cinematic compositions, and imaginative stylization. Use this repository to grab field-tested instructions that respect reference faces while unlocking bold new aesthetics.
 
 ---
 
