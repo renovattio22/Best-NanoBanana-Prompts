@@ -1,29 +1,30 @@
-# Contributing to Best Google nanoBanana Prompts
+# Contributing Guide
 
-Thank you for helping improve this dedicated library of **Google nanoBanana** prompts. To keep the collection sharp and trustworthy, please follow the guidelines below.
+Thanks for helping make nanoBanana prompts better for everyone! Follow these guidelines to keep the library consistent and high quality.
 
-## 🛠 Scope
+## Workflow
 
-- Only submit prompts that are intended for Google nanoBanana image generation or editing workflows.
-- Focus on prompts that respect facial fidelity and legal/ethical boundaries.
-- Do not add generic AI prompts, text-only tasks, or instructions for non-nanoBanana models.
+1. **Discuss (optional):** Open an issue if you want feedback before submitting a prompt or example.
+2. **Fork & branch:** Work on a feature branch named after your contribution (`prompt/add-decision-matrix`).
+3. **Add prompts/examples:** Place prompts in the correct category file. Add supporting examples in `examples/` when helpful.
+4. **Test:** Run the prompt with nanoBanana at least once. Note any surprising behavior in the PR description.
+5. **Submit a PR:** Include context, why the prompt is valuable, and any follow-up ideas.
 
-## ✅ What makes a great contribution
+## Prompt checklist
 
-1. **Field-tested** – You have verified that the prompt works consistently with Google nanoBanana.
-2. **Specific** – The prompt includes concrete styling, lighting, and composition cues (where applicable).
-3. **Well-documented** – Follow the repository format: Category, Difficulty, Goal, and the exact prompt text.
-4. **Safe & respectful** – Avoid sensitive personal data, copyrighted material you do not own, or directions that violate nanoBanana policies.
+- [ ] Uses the standard format (`Category`, `Difficulty`, `Goal`, `Prompt`, `Tips`).
+- [ ] Focused on a single workflow or concept.
+- [ ] Contains clear instructions and expected outputs.
+- [ ] Avoids sensitive, private, or proprietary data.
+- [ ] Provides optional tips, limitations, or variants when useful.
 
-## 📄 Submission checklist
+## Style notes
 
-- [ ] Place your prompt in the appropriate file inside `prompts/` or propose a new category file if needed.
-- [ ] Update `README.md` so the new prompt appears in the catalog.
-- [ ] Add or update an example in `examples/` if you have a workflow or usage tip to share.
-- [ ] Include tests or notes in your PR description that demonstrate expected nanoBanana behavior (screenshots, observations, etc.).
+- Keep prompts self-contained so they can be pasted directly into nanoBanana.
+- Prefer concrete verbs over vague instructions (e.g., "list", "compare", "rank").
+- Limit prompts to ~200 words unless longer context is essential.
+- For examples, include the user input, notable nanoBanana output, and key learnings.
 
-## 🤝 Code of conduct
+## License
 
-By contributing, you agree to uphold a collaborative, respectful environment. Provide constructive feedback, respect fellow contributors, and prioritize user safety.
-
-If you have questions about whether a prompt fits the repository, open an issue for discussion before submitting a pull request.
+By contributing, you agree that your submissions are licensed under the repository's [MIT License](LICENSE).
